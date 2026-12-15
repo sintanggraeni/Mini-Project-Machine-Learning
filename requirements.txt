@@ -1,6 +1,6 @@
 streamlit
 pandas
 joblib
-scikit-learn
+scikit-learn==1.6.1
 plotly
 streamlit-option-menu
